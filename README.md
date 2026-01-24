@@ -41,7 +41,7 @@
 | :--- | :--- | :--- |
 | **Clients** | `Id`, `Name`, `Organization`, `Address` | Информация о заказчиках |
 | **Products** | `Id`, `Name`, `Price`, `Characteristics` | Каталог товаров |
-| **Orders** | `Id`, `OrderDate`, `ClientId`, `ProductId`, `Quantity`, | Заказы
+| **Orders** | `Id`, `OrderDate`, `ClientId`, `ProductId`, `Quantity` | Заказы
 
 ---
 
