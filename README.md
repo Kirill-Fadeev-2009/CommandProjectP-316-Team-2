@@ -40,8 +40,8 @@
 | Таблица | Поля | Описание |
 | :--- | :--- | :--- |
 | **Clients** | `Id`, `Name`, `Organization`, `Address` | Информация о заказчиках |
-| **Products** | `Id`, `Name`, `Price`, `Specifications` | Каталог товаров |
-| **Orders** | `Id`, `Date`, `ClientId`, `ProductId`, `Quantity`, `TotalPrice` | Заказы (сумма вычисляется автоматически) |
+| **Products** | `Id`, `Name`, `Price`, `Characteristics` | Каталог товаров |
+| **Orders** | `Id`, `OrderDate`, `ClientId`, `ProductId`, `Quantity`, | Заказы
 
 ---
 
