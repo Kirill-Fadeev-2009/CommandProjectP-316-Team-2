@@ -1,0 +1,14 @@
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\bin\Debug\net8.0\RabbitMQLoadTester.Common.deps.json
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\bin\Debug\net8.0\RabbitMQLoadTester.Common.runtimeconfig.json
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\bin\Debug\net8.0\RabbitMQLoadTester.Common.dll
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\bin\Debug\net8.0\RabbitMQLoadTester.Common.pdb
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\RabbitMQLoadTester.Common.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\RabbitMQLoadTester.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\RabbitMQLoadTester.Common.AssemblyInfoInputs.cache
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\RabbitMQLoadTester.Common.AssemblyInfo.cs
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\RabbitMQLoadTester.Common.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\RabbitMQLoadTester.Common.dll
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\refint\RabbitMQLoadTester.Common.dll
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\RabbitMQLoadTester.Common.pdb
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\RabbitMQLoadTester.Common.genruntimeconfig.cache
+C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Common\obj\Debug\net8.0\ref\RabbitMQLoadTester.Common.dll
