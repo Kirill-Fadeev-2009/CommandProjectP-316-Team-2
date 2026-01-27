@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "RabbitMQLoadTester.Consumer\\RabbitMQLoadTester.Consumer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "RabbitMQLoadTester.Client\\RabbitMQLoadTester.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

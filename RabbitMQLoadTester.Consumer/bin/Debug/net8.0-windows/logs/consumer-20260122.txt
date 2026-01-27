@@ -1,0 +1,24 @@
+2026-01-22 19:35:59.770 +04:00 [INF] Consumer запущен и слушает очереди...
+2026-01-22 20:52:06.560 +04:00 [INF] Consumer запущен и слушает очереди...
+2026-01-22 20:53:53.572 +04:00 [ERR] Товар не найден: 1
+2026-01-22 21:00:39.481 +04:00 [INF] Клиент добавлен: qwerty
+2026-01-22 21:12:06.643 +04:00 [INF] Consumer запущен и слушает очереди...
+2026-01-22 21:12:23.935 +04:00 [INF] Клиент добавлен: qwerty
+2026-01-22 21:13:28.032 +04:00 [INF] Consumer запущен и слушает очереди...
+2026-01-22 22:03:37.966 +04:00 [INF] Consumer запущен и слушает очереди...
+2026-01-22 22:19:50.373 +04:00 [FTL] Ошибка запуска Consumer
+RabbitMQ.Client.Exceptions.OperationInterruptedException: The AMQP operation was interrupted: AMQP close-reason, initiated by Peer, code=406, text='PRECONDITION_FAILED - inequivalent arg 'durable' for exchange 'topic_exchange' in vhost '/': received 'true' but current is 'false'', classId=40, methodId=10
+   at RabbitMQ.Client.Impl.SimpleBlockingRpcContinuation.GetReply(TimeSpan timeout)
+   at RabbitMQ.Client.Impl.ModelBase.ModelRpc(MethodBase method, ContentHeaderBase header, Byte[] body)
+   at RabbitMQ.Client.Framing.Impl.Model._Private_ExchangeDeclare(String exchange, String type, Boolean passive, Boolean durable, Boolean autoDelete, Boolean internal, Boolean nowait, IDictionary`2 arguments)
+   at RabbitMQ.Client.Impl.ModelBase.ExchangeDeclare(String exchange, String type, Boolean durable, Boolean autoDelete, IDictionary`2 arguments)
+   at RabbitMQ.Client.Impl.AutorecoveringModel.ExchangeDeclare(String exchange, String type, Boolean durable, Boolean autoDelete, IDictionary`2 arguments)
+   at RabbitMQ.Client.IModelExensions.ExchangeDeclare(IModel model, String exchange, String type, Boolean durable, Boolean autoDelete, IDictionary`2 arguments)
+   at RabbitMQLoadTester.Consumer.Services.ConsumerService.InitializeQueues() in C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Consumer\Services\ConsumerService.cs:line 63
+   at RabbitMQLoadTester.Consumer.Services.ConsumerService..ctor() in C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Consumer\Services\ConsumerService.cs:line 38
+   at RabbitMQLoadTester.Consumer.NotificationIcon..ctor() in C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Consumer\NotificationIcon.cs:line 18
+   at RabbitMQLoadTester.Consumer.Program.Main() in C:\Users\1\Desktop\rabbitMQ\RabbitMQLoadTester.Client\RabbitMQLoadTester.Consumer\Program.cs:line 23
+2026-01-22 22:29:39.437 +04:00 [INF] Consumer запущен и слушает очереди...
+2026-01-22 22:30:05.586 +04:00 [INF] Заказ добавлен: OrderId=1, Client=dfdfd, Product=Монитор, Quantity=1
+2026-01-22 22:30:42.389 +04:00 [INF] Клиент добавлен: qwerty (ID: 7)
+2026-01-22 22:31:42.444 +04:00 [INF] Consumer запущен и слушает очереди...
